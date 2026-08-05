@@ -1,4 +1,4 @@
-# Todo API - Gestor de Tareas Backend
+# Task Management REST API
 
 Este es un proyecto backend desarrollado con **Java** y **Spring Boot** que implementa una API REST completa para la gestión de tareas (Todos). El proyecto está diseñado siguiendo las mejores prácticas de desarrollo, incluyendo la separación de responsabilidades, validación de datos y manejo global de excepciones.
 
